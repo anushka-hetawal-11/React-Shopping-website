@@ -36,3 +36,21 @@
     transform: rotate(360deg);
   }
 }
+
+input[type="text"], select {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  padding: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus, select:focus {
+  outline: none;
+  border-color: black;
+}
+
+select {
+  cursor: pointer;
+}
